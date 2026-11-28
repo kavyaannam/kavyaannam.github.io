@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kavya Annam, Seattle-based data engineer specializing in Databricks lakehouses, PySpark pipelines, and cloud data platforms.">
+<title>Kavya Annam | Data Engineer</title>
+<style>
+:root { color-scheme:dark; --bg:#12152a; --panel:#1c2139; --ink:#f1f2fb; --muted:#bfc5da; --accent:#6dd5c9; --line:#333a59; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+a { color:var(--accent); text-underline-offset:.24em; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
+main, footer { width:min(1100px,calc(100% - 2.5rem)); margin-inline:auto; }
+header { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.4rem 0; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+header a { color:var(--ink); text-decoration:none; }
+.brand { font-weight:800; letter-spacing:.12em; color:var(--accent); }
+nav { display:flex; gap:clamp(.8rem,3vw,2rem); flex-wrap:wrap; }
+nav a:hover { color:var(--accent); }
+.hero { padding:clamp(3.8rem,10vw,8rem) 0 4rem; display:grid; grid-template-columns:1.55fr 1fr; gap:clamp(1rem,5vw,5rem); align-items:center; }
+.eyebrow { color:var(--accent); font-size:.875rem; font-weight:750; letter-spacing:.10em; text-transform:uppercase; }
+h1,h2,h3,p { margin:0; }
+h1 { font-size:clamp(3rem,8.5vw,6.8rem); line-height:1; letter-spacing:-.075em; margin:.6rem 0 1.1rem; }
+h2 { font-size:clamp(2rem,4vw,3.15rem); line-height:1.12; letter-spacing:-.04em; margin-bottom:1.4rem; }
+h3 { font-size:1.35rem; line-height:1.2; }
+.summary { color:var(--muted); max-width:52ch; font-size:1.12rem; }
+.actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.65rem; }
+.button { display:inline-flex; align-items:center; min-height:44px; border:1px solid var(--line); border-radius:.55rem; text-decoration:none; padding:.45rem 1rem; color:var(--ink); font-weight:700; }
+.button:hover { border-color:var(--accent); }
+.primary { background:var(--accent); color:#11231f; border-color:var(--accent); }
+section+section { border-top:1px solid var(--line); padding:3.3rem 0; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:.8rem; padding:1.35rem; display:flex; flex-direction:column; gap:.7rem; }
+.card .context,.stack,.date { color:var(--muted); }
+.metrics { display:flex; flex-wrap:wrap; gap:.4rem .9rem; color:var(--accent); font-weight:700; }
+.card a { align-self:flex-start; margin-top:auto; }
+.stack { font-size:.9rem; }
+.jobs { list-style:none; padding:0; margin:0; }
+.jobs > li { display:grid; grid-template-columns:1fr auto; gap:.3rem 1rem; border-bottom:1px solid var(--line); padding:1rem 0; }
+.jobs li p { grid-column:1; }
+.skills { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.3rem; }
+.skills p,.contact p { margin-top:.45rem; color:var(--muted); }
+footer { border-top:1px solid var(--line); color:var(--muted); padding:1.1rem 0; }
+@media (max-width:680px) { .hero,.grid,.skills { grid-template-columns:1fr; } .jobs > li { grid-template-columns:1fr; } }
+body { background:radial-gradient(ellipse at 18% 0%,#252344 0,transparent 42rem),var(--bg); }
+header { border:0; }
+.hero { min-height:min(730px,87svh); grid-template-columns:1.2fr 1fr; }
+.hero h1 { color:var(--accent); font-family:Georgia,serif; font-weight:700; font-size:clamp(3.1rem,7vw,6rem); letter-spacing:-.045em; }
+.hello { font-size:1.45rem; color:var(--muted); }
+.role { display:inline-block; padding:.25rem .9rem; margin:0 0 .9rem; border:1px solid var(--line); border-radius:2rem; color:var(--accent); font-weight:700; }
+.profile-mark { width:min(72%,20rem); aspect-ratio:1; display:grid; place-items:center; margin-inline:auto; border-radius:50%; border:3px solid var(--accent); background:radial-gradient(circle at 35% 30%,#344b5b,#222842 65%); color:var(--accent); font:700 clamp(4rem,9vw,8rem)/1 Georgia,serif; }
+section+section { padding:clamp(3rem,7vw,5.5rem) 0; }
+.about-copy { display:grid; grid-template-columns:1fr 1.7fr; gap:2rem; }
+.about-copy p { color:var(--muted); }
+.about-copy p+p { margin-top:1rem; }
+.proof { display:grid; grid-template-columns:repeat(3,1fr); margin-top:2rem; gap:1rem; }
+.proof div { border-top:1px solid var(--line); padding:.85rem 0; }
+.proof strong { display:block; color:var(--accent); font-size:1.55rem; }
+.jobs { border-left:2px solid var(--line); padding-left:1.3rem; }
+.jobs > li { display:block; border:0; padding:.35rem 0; }
+.jobs details,.skills>div { border:1px solid var(--line); border-radius:.75rem; padding:.9rem 1.1rem; background:var(--panel); }
+.jobs summary { cursor:pointer; font-weight:750; }
+.jobs details p { margin-top:.45rem; color:var(--muted); }
+.date { display:block; font-size:.88rem; font-weight:500; }
+.filters { display:flex; flex-wrap:wrap; gap:.55rem; margin-bottom:1.35rem; }
+.filters[hidden] { display:none; }
+.filters button { font:inherit; color:var(--ink); background:transparent; border:1px solid var(--line); border-radius:2rem; padding:.4rem .95rem; cursor:pointer; }
+.filters button[aria-pressed=true] { color:#102423; background:var(--accent); border-color:var(--accent); }
+.filters button:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.card[hidden] { display:none; }
+.card { border-top:2px solid var(--accent); }
+.contact { text-align:center; }
+.contact .actions { justify-content:center; }
+@media (max-width:680px) { .hero,.about-copy { grid-template-columns:1fr; } .hero { min-height:0; } .profile-mark { width:min(52%,12rem); } .proof { grid-template-columns:1fr; gap:0; } }
+.site-header { position:sticky; top:0; z-index:5; padding:1rem clamp(1.25rem,4vw,3.5rem); background:#171b2e; box-shadow:0 4px 18px #080b1640; }
+section[id] { scroll-margin-top:5rem; }
+#about,#experience { margin-inline:calc((min(1100px,100vw - 2.5rem) - 100vw) / 2); padding-inline:max(1.25rem,calc((100% - 66rem) / 2)); }
+#about { background:#f5f3ee; color:#20243a; }
+#about>h2,#about>.eyebrow,#experience>h2 { text-align:center; }
+#about>.eyebrow { color:#206f68; margin-bottom:.8rem; }
+#about>h2,#experience>h2 { margin-bottom:2.2rem; }
+.focuses { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; list-style:none; padding:0; margin:0 0 1.25rem; }
+.focuses li,.bio { background:#fff; border:1px solid #e4ded2; border-radius:1rem; }
+.focuses li { text-align:center; padding:1.2rem .55rem; font-weight:700; }
+.focuses span { display:grid; place-items:center; width:2.45rem; height:2.45rem; margin:0 auto .65rem; background:#dff3ef; color:#116754; border-radius:.65rem; font-size:1.2rem; }
+.focuses li:nth-child(2) span { background:#faefd8; color:#85501f; }
+.focuses li:nth-child(3) span { background:#e9eafd; color:#4a467f; }
+.focuses li:nth-child(4) span { background:#f7e6ef; color:#8b365a; }
+.bio { padding:clamp(1.1rem,4vw,2.2rem); }
+.about-copy { display:block; }
+.about-copy p { color:#394258; }
+.proof { border-top:1px solid #e4ded2; padding-top:1.25rem; text-align:center; }
+.proof div { border:0; padding:0; }
+.proof strong { color:#236e65; }
+.proof div:nth-child(2) strong { color:#82591e; }
+.proof div:nth-child(3) strong { color:#465695; }
+#experience { background:#14172c; }
+#experience>h2 { color:var(--accent); }
+.jobs { position:relative; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 2.7rem; border:0; padding:0; }
+.jobs::before { content:""; position:absolute; inset:.9rem auto .9rem 50%; border-left:2px solid var(--line); transform:translateX(-50%); }
+.jobs > li { position:relative; grid-column:2; padding:0; }
+.jobs > li:first-child { grid-column:1; grid-row:1; }
+.jobs > li:nth-child(2) { grid-row:1; }
+.jobs > li:not(:first-child)::before { content:""; position:absolute; left:-1.35rem; top:1.45rem; transform:translateX(-50%); width:.7rem; height:.7rem; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px #14172c; }
+.jobs summary { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:.7rem; list-style:none; }
+.jobs summary::-webkit-details-marker { display:none; }
+.jobs summary::after { content:""; width:.5rem; height:.5rem; border:solid var(--muted); border-width:0 1px 1px 0; transform:rotate(45deg); margin-right:.2rem; }
+.jobs details[open] summary::after { transform:rotate(225deg); }
+.org-mark { display:grid; place-items:center; width:2.55rem; height:2.55rem; background:#29434b; border-radius:.55rem; color:#a9ece0; font-size:.8rem; }
+.jobs .date { color:var(--accent); }
+.jobs > li:first-child .org-mark { background:#493b2c; color:#f4d49d; }
+.jobs > li:first-child .date { color:#f4d49d; }
+@media(max-width:680px) {
+  .focuses { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .proof { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem; font-size:.875rem; }
+  .proof strong { font-size:1.15rem; }
+  .jobs { grid-template-columns:1fr; padding-left:1.15rem; }
+  .jobs::before { left:0; }
+  .jobs li,.jobs > li:first-child,.jobs > li:nth-child(2) { grid-column:1; grid-row:auto; }
+  .jobs > li:not(:first-child)::before { left:-1.15rem; }
+}
+.jobs details[open] summary { border-bottom:1px solid var(--line); padding-bottom:.8rem; margin-bottom:.75rem; }
+.outcomes { padding-left:1.25rem; margin:.55rem 0 .25rem; color:var(--muted); }
+.outcomes li+li { margin-top:.35rem; }
+.outcomes li::marker { color:var(--accent); }
+.jobs > li:first-child .outcomes li::marker { color:#f4d49d; }
+.jobs > li { align-self:start; }
+.jobs > li:first-child details { background:#20243e; padding:1.15rem 1.3rem; }
+.jobs > li:first-child::after { content:""; position:absolute; right:-1.35rem; top:1.45rem; transform:translateX(50%); width:.7rem; height:.7rem; border-radius:50%; background:#f4d49d; box-shadow:0 0 0 4px #14172c; }
+.jobs > li:nth-child(2)::before { background:var(--accent); top:2.45rem; }
+.jobs > .undergraduate { grid-column:1; grid-row:4; }
+.jobs > .undergraduate::before { display:none; }
+.jobs > .undergraduate::after { content:""; position:absolute; right:-1.35rem; top:1.45rem; transform:translateX(50%); width:.7rem; height:.7rem; border-radius:50%; background:#f4d49d; box-shadow:0 0 0 4px #14172c; }
+.jobs > .undergraduate .org-mark { background:#493b2c; color:#f4d49d; }
+.jobs > .undergraduate .date { color:#f4d49d; }
+.jobs > li:nth-child(5)::before { top:2.45rem; }
+@media(max-width:680px) {
+  .jobs > li:first-child::after { right:auto; left:-1.15rem; transform:translateX(-50%); }
+  .jobs > li:nth-child(2)::before,.jobs > li:nth-child(5)::before { top:1.45rem; }
+  .jobs > .undergraduate { grid-row:auto; }
+  .jobs > .undergraduate::after { right:auto; left:-1.15rem; transform:translateX(-50%); }
+}
+#skills { background:#f5f3ee; color:#20243a; margin-inline:calc((min(1100px,100vw - 2.5rem) - 100vw) / 2); padding-inline:max(1.25rem,calc((100% - 66rem) / 2)); }
+#skills>.eyebrow,#skills>h2 { text-align:center; }
+#skills>.eyebrow { color:#206f68; margin-bottom:.8rem; }
+#skills>h2 { margin-bottom:2.2rem; }
+#skills .skills { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.skill-card { background:#fff; border:1px solid #e4ded2; border-radius:1rem; padding:1.2rem; }
+.skill-card h3 { display:flex; align-items:center; gap:.65rem; font-size:1rem; }
+.skill-card h3 span { display:grid; flex:none; place-items:center; width:2.35rem; height:2.35rem; border-radius:.6rem; background:#dff3ef; color:#116754; font-size:1.2rem; }
+.skill-card:nth-child(2) h3 span,.skill-card:nth-child(6) h3 span { background:#faefd8; color:#85501f; }
+.skill-card:nth-child(3) h3 span { background:#e9eafd; color:#4a467f; }
+.skill-card:nth-child(4) h3 span { background:#e1edf9; color:#1b587f; }
+.skill-card:nth-child(5) h3 span { background:#f7e6ef; color:#8b365a; }
+.skill-card ul { display:flex; flex-wrap:wrap; gap:.35rem; list-style:none; padding:0; margin:.85rem 0 0; }
+.skill-card li { border-radius:2rem; background:#f1eee6; color:#41495b; font-size:.875rem; padding:.22rem .65rem; }
+#skills .skill-card p { color:#41495b; font-size:.875rem; margin-top:.7rem; }
+.certifications { margin-top:1.6rem; padding:1.55rem 1rem; text-align:center; background:#171b2e; color:#f1f2fb; border-radius:1rem; }
+.certifications ul { display:flex; flex-wrap:wrap; justify-content:center; gap:.65rem; list-style:none; margin:.75rem 0 0; padding:0; }
+.certifications li { border:1px solid #555d79; border-radius:2rem; padding:.45rem .85rem; font-size:.875rem; }
+@media(max-width:820px) { #skills .skills { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { #skills .skills { grid-template-columns:1fr; } }
+#projects,#contact { margin-inline:calc((min(1100px,100vw - 2.5rem) - 100vw) / 2); padding-inline:max(1.25rem,calc((100% - 66rem) / 2)); }
+#projects { background:#14172c; }
+#projects>.eyebrow,#projects>h2 { text-align:center; }
+#projects>.eyebrow { margin-bottom:.75rem; }
+.filters { justify-content:center; margin-bottom:2rem; }
+#projects .grid { grid-template-columns:1fr; gap:1.5rem; }
+#projects .card { display:grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); padding:0; gap:0; overflow:hidden; border:1px solid var(--line); background:#20243e; border-radius:1rem; }
+#projects .card[hidden] { display:none; }
+.project-flow { display:grid; align-content:center; justify-items:center; min-height:15rem; margin:0; padding:1.4rem; list-style:none; background:radial-gradient(ellipse at center,#354061,#272d4d 75%); }
+.project-flow li { position:relative; text-align:center; width:min(100%,14rem); padding:.55rem .55rem; background:#222b48; border:1px solid #5b7890; color:#dcf5f2; border-radius:.5rem; }
+.project-flow li+li { margin-top:1rem; }
+.project-flow li+li::before { position:absolute; content:""; height:1rem; border-left:1px solid var(--accent); left:50%; bottom:100%; }
+.project-copy { display:flex; flex-direction:column; align-items:flex-start; gap:.7rem; padding:clamp(1.15rem,3vw,2rem); }
+.project-copy .stack { display:flex; flex-wrap:wrap; gap:.35rem; list-style:none; padding:0; margin:0 0 .3rem; }
+.project-copy .stack li { background:#303656; padding:.15rem .6rem; border-radius:2rem; }
+.project-copy .context { margin-top:-.45rem; }
+.project-metrics { width:100%; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.5rem; margin:.4rem 0; }
+.project-metrics div { display:flex; flex-direction:column-reverse; justify-content:center; text-align:center; background:#161a31; border-radius:.55rem; min-height:4.35rem; padding:.5rem .25rem; }
+.project-metrics dt { color:var(--muted); font-size:.85rem; line-height:1.35; }
+.project-metrics dd { margin:0; font-weight:800; color:var(--ink); }
+.project-copy .button { border-radius:2rem; }
+#contact { background:#101323; padding-bottom:2.5rem; }
+#contact h2 span { color:var(--accent); }
+.socials { display:flex; justify-content:center; flex-wrap:wrap; gap:1rem; margin:1.8rem 0 2.5rem; }
+.socials a { display:grid; place-items:center; width:3.65rem; height:3.65rem; border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:50%; text-decoration:none; font-weight:800; }
+.socials a:hover { border-color:var(--accent); color:var(--accent); }
+.socials svg { width:1.45rem; height:1.45rem; }
+#contact .credit { font-size:.875rem; }
+@media(max-width:680px) { #projects .card { grid-template-columns:1fr; } .project-flow { min-height:10rem; } }
+@media(max-width:360px) { .project-metrics { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="#top" aria-label="Kavya Annam home">KA</a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Connect</a></nav>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="name">
+<div>
+<p class="hello">Hi, I’m</p>
+<h1 id="name">Kavya Annam</h1>
+<p class="role">Data Engineer · Cloud Data Platforms</p>
+<p class="summary">I’m a Data Engineer with 6+ years of experience building cloud lakehouses, distributed data pipelines, and analytics platforms on AWS and Azure. I’m open to Data Engineer roles focused on Databricks, PySpark, and reliable data delivery.</p>
+<div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="Kavya-Annam-Resume.pdf" download>Download Resume</a><a class="button" href="https://github.com/kavyaannam">GitHub</a><a class="button" href="https://www.linkedin.com/in/kavyaannam/">LinkedIn</a></div>
+</div>
+<div class="profile-mark" aria-hidden="true">KA</div>
+</section>
+<section id="about">
+<p class="eyebrow">About me</p>
+<h2>Why data engineering?</h2>
+<ul class="focuses" aria-label="Areas of focus">
+<li><span aria-hidden="true">↳</span>Data pipelines</li>
+<li><span aria-hidden="true">▤</span>Cloud lakehouses</li>
+<li><span aria-hidden="true">✓</span>Data quality</li>
+<li><span aria-hidden="true">◈</span>AI-powered analytics</li>
+</ul>
+<div class="bio">
+<div class="about-copy"><div><p>I started in insurance data, improving the pipelines behind policy and claims reporting. In telecom, I worked with sensor and weather data to help operations teams prioritize tower maintenance.</p>
+<p>At George Mason University, I built a retrieval pipeline that helped students find current, cited university guidance. My recent geospatial work combines Databricks, AWS, and human-reviewed AI summaries to help assessment teams prioritize Virginia dams.</p></div>
+</div>
+<div class="proof"><div><strong>6+ years</strong>Data engineering experience</div><div><strong>5M+ records daily</strong>Telecom pipelines</div><div><strong>15%</strong>Shorter telecom outage response time</div></div>
+</div>
+</section>
+<section id="experience">
+<h2>Education &amp; Experience</h2>
+<ul class="jobs">
+<li><details><summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Class of 2026</span></span></summary><p><strong>M.S. in Data Analytics Engineering</strong> · Fairfax, VA</p><ul class="outcomes"><li>Graduated with a 3.87/4.00 GPA.</li></ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">BH</span><span>Blue Horse Digital<span class="date">Jun 2026 – Present</span></span></summary><p><strong>Data Engineer</strong> · Seattle, WA</p><ul class="outcomes"><li>Built a governed Databricks lakehouse on AWS that combined flood exposure, vulnerability, and inventory data for 2,702 Virginia dams.</li><li>Used Lakeflow to validate data across sources and score dam risk. The model identified 244 high-priority dams and narrowed the initial assessment scope by 91%.</li><li>Built an event-driven Amazon Bedrock workflow that generated inspection summaries for human review.</li><li>Delivered geospatial reporting through Power BI and Databricks Genie and presented the project at the STAR-TIDES Annual Conference.</li></ul></details></li>
+<li>
+  <details>
+    <summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Sep 2024 – May 2026</span></span></summary>
+    <p><strong>Graduate Research Assistant</strong> · Fairfax, VA</p>
+    <ul class="outcomes">
+      <li>Built an automated Python, LlamaIndex, and FAISS ingestion pipeline for university immigration guidance and PDF policy handbooks. Used hash-based change detection and metadata tagging to keep answers current and backed by citations.</li>
+      <li>Monitored retrieval confidence using SQL, FAISS similarity scores, and response logs, identifying <strong>15+ documentation gaps</strong> in guidance for international students.</li>
+      <li>Gathered requirements from university stakeholders and users, coordinated user acceptance testing, and tracked feedback and improvements in Jira.</li>
+      <li>Used Claude Code and ChatGPT/Codex for design, debugging, and automated testing, reviewing generated code for security, correctness, and maintainability.</li>
+      <li>Mentored undergraduate students in Python, SQL, and debugging through hands-on labs and office hours.</li>
+    </ul>
+  </details>
+</li>
+<li><details><summary><span class="org-mark" aria-hidden="true">TCS</span><span>Tata Consultancy Services<span class="date">Oct 2022 – Aug 2024</span></span></summary><p><strong>Data Engineer · Telecom Analytics</strong> · Karnataka, India</p><ul class="outcomes"><li>Built a medallion lakehouse in Azure Databricks to combine CRM records, IoT sensor readings, and weather data.</li><li>Optimized PySpark pipelines processing 5M+ records daily, improving data freshness by 40% and reducing ETL failures by 30%.</li><li>Used anomaly detection to flag potential tower failures, reducing outage response time by 15%.</li><li>Delivered Power BI dashboards and Azure Synapse reports to help operations teams prioritize maintenance.</li></ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">LTI</span><span>Larsen &amp; Toubro Infotech<span class="date">May 2019 – Sep 2022</span></span></summary><p><strong>Data Engineer · Insurance Data Platforms</strong> · Tamil Nadu, India</p><ul class="outcomes"><li>Modernized policy and claims ETL in Informatica PowerCenter, reducing processing time by 35%.</li><li>Designed dimensional models and tuned Oracle and SQL Server queries, improving report load times by 40%.</li><li>Automated source-to-target reconciliation and resolved more than 25 reporting discrepancies.</li><li>Automated nightly ingestion and scheduling with Bash and CA AutoSys and added validation and approval gates to ETL releases.</li></ul></details></li>
+<li class="undergraduate"><details><summary><span class="org-mark" aria-hidden="true">AU</span><span>Anna University<span class="date">Class of 2019</span></span></summary><p><strong>Bachelor of Technology</strong> · Chennai</p><ul class="outcomes"><li>Graduated with a 7.5/10 GPA.</li></ul></details></li>
+</ul>
+</section>
+<section id="skills">
+<p class="eyebrow">Technical toolkit</p>
+<h2>Skills and expertise</h2>
+<div class="skills">
+<article class="skill-card"><h3><span aria-hidden="true">⌘</span>Programming &amp; Processing</h3><ul><li>Python</li><li>SQL</li><li>PySpark</li><li>Spark SQL</li><li>Bash</li><li>Linux</li><li>Pandas</li></ul></article>
+<article class="skill-card"><h3><span aria-hidden="true">▥</span>Business Intelligence</h3><ul><li>Power BI</li><li>Microsoft Fabric</li><li>Direct Lake</li><li>Semantic Models</li><li>OneLake</li><li>Azure Synapse</li></ul></article>
+<article class="skill-card"><h3><span aria-hidden="true">▤</span>Data Platforms &amp; Modeling</h3><ul><li>Databricks</li><li>Delta Lake</li><li>Unity Catalog</li><li>Snowflake</li><li>PostgreSQL</li><li>Oracle</li><li>SQL Server</li><li>Dimensional Modeling</li></ul></article>
+<article class="skill-card"><h3><span aria-hidden="true">☁</span>Cloud &amp; Orchestration</h3><ul><li>AWS</li><li>Azure</li><li>Azure Data Factory</li><li>Apache Airflow</li><li>Lakeflow</li><li>Azure DevOps</li><li>CI/CD</li></ul></article>
+<article class="skill-card"><h3><span aria-hidden="true">✓</span>ETL &amp; Data Quality</h3><ul><li>Informatica PowerCenter</li><li>Incremental Loading</li><li>SCD Type 2</li><li>Data Validation</li><li>Reconciliation</li></ul></article>
+<article class="skill-card"><h3><span aria-hidden="true">✦</span>Applied AI</h3><ul><li>Amazon Bedrock</li><li>Databricks Genie</li><li>LangChain</li><li>LangGraph</li><li>Text-to-SQL</li><li>LlamaIndex</li><li>FAISS</li><li>RAG</li><li>GitHub Copilot</li><li>Codex</li><li>Claude Code</li></ul><p>Building RAG pipelines and exploring LLM applications for governed data.</p></article>
+</div>
+<div class="certifications">
+<h3>Certifications</h3>
+<ul>
+<li>Microsoft Certified: Fabric Data Engineer Associate (DP-700) · July 2026</li>
+<li>AWS Certified Cloud Practitioner · 2025</li>
+<li>AWS Certified Data Engineer - Associate</li>
+</ul>
+</div>
+</section>
+<section id="projects">
+<p class="eyebrow">Featured work</p>
+<h2>Projects</h2>
+<div class="filters" aria-label="Filter projects" hidden>
+<button type="button" data-filter="all" aria-pressed="true">All</button>
+<button type="button" data-filter="platforms" aria-pressed="false">Data platforms</button>
+<button type="button" data-filter="ai" aria-pressed="false">Applied AI</button>
+<button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+</div>
+<div class="grid">
+<article class="card" data-category="platforms ai"><ol class="project-flow" aria-label="Project workflow"><li>Claims records</li><li>Bronze, Silver, and Gold tables</li><li>SQL and chatbot analytics</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Azure Databricks</li><li>Delta Lake</li><li>PySpark</li><li>SQL</li></ul><h3>Azure Insurance Claims Data Platform</h3><p class="context">Azure lakehouse</p><p>Built a medallion lakehouse for insurance claims analytics. The pipeline processed more than 575,000 claims records in Delta Lake, supported SQL queries in under five seconds, and provided auditable natural-language analysis through a rule-based Text-to-SQL chatbot.</p><dl class="project-metrics"><div><dt>Claims records processed</dt><dd>575K+</dd></div><div><dt>SQL query time</dt><dd>Under 5 seconds</dd></div><div><dt>Lakehouse layers</dt><dd>3</dd></div></dl></div></article>
+<article class="card" data-category="ai"><ol class="project-flow" aria-label="Project workflow"><li>Plain-language question</li><li>Read-only SQL</li><li>Reporting results</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Python</li><li>SQL</li><li>Playwright MCP</li></ul><h3>Text-to-SQL Analytics</h3><p class="context">George Mason University</p><p>Built a platform that converts reporting questions into SQL through auditable, read-only database access. Designed relational schemas and automated regression validation.</p><dl class="project-metrics"><div><dt>Reporting turnaround</dt><dd>2–3 days to minutes</dd></div><div><dt>IT team</dt><dd>5 people</dd></div><div><dt>Database access</dt><dd>Read-only</dd></div></dl><a class="button primary" href="https://github.com/kavyaannam/text-to-sql-analytics#readme">Read the case study</a></div></article>
+<article class="card" data-category="platforms"><ol class="project-flow" aria-label="Project workflow"><li>IoT and weather</li><li>Azure lakehouse</li><li>Maintenance insights</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Azure Databricks</li><li>Delta Lake</li><li>Airflow</li></ul><h3>Telecom Predictive Maintenance</h3><p class="context">Tata Consultancy Services</p><p>Combined CRM, IoT, and weather data in an Azure lakehouse. Tuned Spark jobs and built anomaly detection and reporting to help teams prioritize tower maintenance.</p><dl class="project-metrics"><div><dt>Records processed daily</dt><dd>5M+</dd></div><div><dt>Shorter outage response time</dt><dd>15%</dd></div><div><dt>Fewer ETL failures</dt><dd>30%</dd></div></dl><a class="button primary" href="https://github.com/kavyaannam/telecom-predictive-maintenance-lakehouse#readme">Read the case study</a></div></article>
+<article class="card" data-category="platforms"><ol class="project-flow" aria-label="Project workflow"><li>Policy and claims</li><li>ETL and reconciliation</li><li>Reporting tables</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Informatica PowerCenter</li><li>Oracle</li><li>SQL Server</li></ul><h3>Insurance Data Platform Modernization</h3><p class="context">Larsen & Toubro Infotech</p><p>Modernized policy and claims ETL, designed dimensional models, tuned database queries, and automated reconciliation across Oracle and SQL Server.</p><dl class="project-metrics"><div><dt>Shorter ETL processing time</dt><dd>35%</dd></div><div><dt>Shorter report load times</dt><dd>40%</dd></div><div><dt>Discrepancies resolved</dt><dd>25+</dd></div></dl><a class="button primary" href="https://github.com/kavyaannam/insurance-data-platform-modernization#readme">Read the case study</a></div></article>
+<article class="card" data-category="ai automation"><ol class="project-flow" aria-label="Project workflow"><li>Stakeholder request</li><li>SQL or ETL agent</li><li>Analysis or export</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>LangGraph</li><li>LangChain</li><li>Pydantic</li><li>Pandas</li><li>PostgreSQL</li></ul><h3>Multi-Agent Ride-Sharing Analytics &amp; Automated ETL</h3><p class="context">Independent project</p><p>Built a LangGraph workflow that uses Pydantic to route plain-language requests to a SQL analysis agent or a Python ETL agent. The SQL agent inspects live schemas and sample records from five PostgreSQL tables and guards against destructive statements. The ETL agent uses Pandas and REST APIs to inspect and transform source data into CSV and Parquet outputs.</p><dl class="project-metrics"><div><dt>PostgreSQL records</dt><dd>61,000+</dd></div><div><dt>Source tables</dt><dd>5</dd></div><div><dt>ETL outputs</dt><dd>CSV &amp; Parquet</dd></div></dl></div></article>
+<article class="card" data-category="automation"><ol class="project-flow" aria-label="Project workflow"><li>Content queue</li><li>Scheduled Lambda</li><li>LinkedIn post</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Python</li><li>AWS Lambda</li><li>Amazon S3</li><li>EventBridge</li></ul><h3>Automated LinkedIn Publishing System</h3><p class="context">Independent project</p><p>Built a serverless workflow that queues posts as JSON in Amazon S3 and uses EventBridge to trigger a Python Lambda function that publishes them through LinkedIn’s REST API. The system records status, timestamps, and published URLs in S3, uses Secrets Manager and IAM for credential access, and tracks execution in CloudWatch.</p><dl class="project-metrics"><div><dt>Scheduling</dt><dd>EventBridge</dd></div><div><dt>Publishing</dt><dd>AWS Lambda</dd></div><div><dt>Queue and status</dt><dd>Amazon S3</dd></div></dl></div></article>
+</div>
+</section>
+<section class="contact" id="contact">
+<h2>Let’s <span>connect</span></h2>
+<p>Open to Data Engineer roles in Seattle and open to relocation.</p>
+<div class="socials">
+<a href="https://www.linkedin.com/in/kavyaannam/" aria-label="LinkedIn" title="LinkedIn">in</a>
+<a href="mailto:annamkavya@gmail.com" aria-label="Email Kavya" title="annamkavya@gmail.com">✉</a>
+<a href="https://github.com/kavyaannam" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+</div>
+<p class="credit">© 2026 Kavya Annam</p>
+</section>
+</main>
+<script>
+const filters = document.querySelector(".filters");
+const cards = document.querySelectorAll("[data-category]");
+filters.hidden = false;
+filters.addEventListener("click", (event) => {
+  const selected = event.target.closest("button[data-filter]");
+  if (!selected) return;
+  const category = selected.dataset.filter;
+  for (const button of filters.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button === selected));
+  }
+  for (const card of cards) {
+    card.hidden = category !== "all" && !card.dataset.category.split(" ").includes(category);
+  }
+});
+</script>
+</body>
+</html>
