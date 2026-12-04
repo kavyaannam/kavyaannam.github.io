@@ -275,8 +275,29 @@ section[id] { scroll-margin-top:5rem; }
 <button type="button" data-filter="platforms" aria-pressed="false">Data platforms</button>
 <button type="button" data-filter="ai" aria-pressed="false">Applied AI</button>
 <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+<button type="button" data-filter="analytics" aria-pressed="false">Analytics &amp; modeling</button>
 </div>
 <div class="grid">
+<article class="card" data-category="analytics">
+  <ol class="project-flow" aria-label="Project workflow"><li>User behavior events</li><li>KPI tracking and A/B testing</li><li>Feature recommendations</li></ol>
+  <div class="project-copy">
+    <ul class="stack" aria-label="Technologies"><li>Snowflake</li><li>SQL</li><li>Python</li><li>scikit-learn</li><li>Tableau</li></ul>
+    <h3>Product Experimentation &amp; KPI Optimization Framework</h3>
+    <p>Analyzed user behavior to define more than 12 product KPIs, including retention and conversion. Built reusable SQL metric pipelines using common table expressions to evaluate six A/B experiments and used statistical power analysis to plan hypothesis tests.</p>
+    <p>Built gradient boosting and logistic regression models for churn prediction, improving accuracy by 18%. Presented experiment results in Tableau dashboards and recommended at least three changes to feature priorities.</p>
+    <dl class="project-metrics"><div><dt>User events analyzed</dt><dd>500K+</dd></div><div><dt>A/B experiments evaluated</dt><dd>6</dd></div><div><dt>Conversion lift</dt><dd>Up to 6.8%</dd></div></dl>
+  </div>
+</article>
+<article class="card" data-category="analytics">
+  <ol class="project-flow" aria-label="Project workflow"><li>Transaction records</li><li>Time-series modeling</li><li>Forecasts and backtesting</li></ol>
+  <div class="project-copy">
+    <ul class="stack" aria-label="Technologies"><li>BigQuery</li><li>SQL</li><li>Python</li><li>ARIMA</li><li>XGBoost</li><li>MLflow</li></ul>
+    <h3>Revenue Forecasting &amp; Demand Modeling</h3>
+    <p>Used BigQuery window functions to track cohort revenue over time across four regions. Built more than 20 features, including rolling averages, lag variables, and seasonality indices, for ARIMA and XGBoost models.</p>
+    <p>Tracked more than 25 runs in MLflow to compare hyperparameter settings and performance. Used cross-validation and backtesting to assess forecast stability.</p>
+    <dl class="project-metrics"><div><dt>Transactions processed</dt><dd>300K+</dd></div><div><dt>Regions analyzed</dt><dd>4</dd></div><div><dt>MAPE improvement over baseline</dt><dd>14%</dd></div></dl>
+  </div>
+</article>
 <article class="card" data-category="platforms ai"><ol class="project-flow" aria-label="Project workflow"><li>Claims records</li><li>Bronze, Silver, and Gold tables</li><li>SQL and chatbot analytics</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Azure Databricks</li><li>Delta Lake</li><li>PySpark</li><li>SQL</li></ul><h3>Azure Insurance Claims Data Platform</h3><p class="context">Azure lakehouse</p><p>Built a medallion lakehouse for insurance claims analytics. The pipeline processed more than 575,000 claims records in Delta Lake, supported SQL queries in under five seconds, and provided auditable natural-language analysis through a rule-based Text-to-SQL chatbot.</p><dl class="project-metrics"><div><dt>Claims records processed</dt><dd>575K+</dd></div><div><dt>SQL query time</dt><dd>Under 5 seconds</dd></div><div><dt>Lakehouse layers</dt><dd>3</dd></div></dl></div></article>
 <article class="card" data-category="ai"><ol class="project-flow" aria-label="Project workflow"><li>Plain-language question</li><li>Read-only SQL</li><li>Reporting results</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Python</li><li>SQL</li><li>Playwright MCP</li></ul><h3>Text-to-SQL Analytics</h3><p class="context">George Mason University</p><p>Built a platform that converts reporting questions into SQL through auditable, read-only database access. Designed relational schemas and automated regression validation.</p><dl class="project-metrics"><div><dt>Reporting turnaround</dt><dd>2–3 days to minutes</dd></div><div><dt>IT team</dt><dd>5 people</dd></div><div><dt>Database access</dt><dd>Read-only</dd></div></dl><a class="button primary" href="https://github.com/kavyaannam/text-to-sql-analytics#readme">Read the case study</a></div></article>
 <article class="card" data-category="platforms"><ol class="project-flow" aria-label="Project workflow"><li>IoT and weather</li><li>Azure lakehouse</li><li>Maintenance insights</li></ol><div class="project-copy"><ul class="stack" aria-label="Technologies"><li>Azure Databricks</li><li>Delta Lake</li><li>Airflow</li></ul><h3>Telecom Predictive Maintenance</h3><p class="context">Tata Consultancy Services</p><p>Combined CRM, IoT, and weather data in an Azure lakehouse. Tuned Spark jobs and built anomaly detection and reporting to help teams prioritize tower maintenance.</p><dl class="project-metrics"><div><dt>Records processed daily</dt><dd>5M+</dd></div><div><dt>Shorter outage response time</dt><dd>15%</dd></div><div><dt>Fewer ETL failures</dt><dd>30%</dd></div></dl><a class="button primary" href="https://github.com/kavyaannam/telecom-predictive-maintenance-lakehouse#readme">Read the case study</a></div></article>
