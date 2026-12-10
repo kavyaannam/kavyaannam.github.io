@@ -227,11 +227,25 @@ section[id] { scroll-margin-top:5rem; }
 <section id="experience">
 <h2>Education &amp; Experience</h2>
 <ul class="jobs">
-<li><details><summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Class of 2026</span></span></summary><p><strong>M.S. in Data Analytics Engineering</strong> · Fairfax, VA</p><ul class="outcomes"><li>Graduated with a 3.87/4.00 GPA.</li></ul></details></li>
-<li><details><summary><span class="org-mark" aria-hidden="true">BH</span><span>Blue Horse Digital<span class="date">Jun 2026 – Present</span></span></summary><p><strong>Data Engineer</strong> · Seattle, WA</p><ul class="outcomes"><li>Built a governed Databricks lakehouse on AWS that combined flood exposure, vulnerability, and inventory data for 2,702 Virginia dams.</li><li>Used Lakeflow to validate data across sources and score dam risk. The model identified 244 high-priority dams and narrowed the initial assessment scope by 91%.</li><li>Built an event-driven Amazon Bedrock workflow that generated inspection summaries for human review.</li><li>Delivered geospatial reporting through Power BI and Databricks Genie and presented the project at the STAR-TIDES Annual Conference.</li></ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Class of 2026</span></span></summary>
+    <p><strong>Graduate Research Assistant</strong> · Fairfax, VA</p>
+    <ul class="outcomes">
+      <li>Built an automated RAG ingestion and ETL pipeline using Python, LlamaIndex, and FAISS for university immigration guidance and policy handbooks. Used hash-based change detection and metadata tagging to keep retrieval current and backed by citations.</li>
+      <li>Built SQL monitoring and audit workflows that tracked query telemetry, FAISS similarity scores, and response logs. Identified 15+ documentation gaps and supported recurring international student inquiries.</li>
+      <li>Gathered requirements, conducted user acceptance testing, and tracked feedback and development work in Jira across Agile sprints.</li>
+      <li>Mentored undergraduate students in Python, SQL, and debugging through labs and office hours.</li>
+    </ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">BH</span><span>Blue Horse Digital<span class="date">Jun 2026 – Present</span></span></summary>
+    <p><strong>Data Engineer</strong> · Remote</p>
+    <ul class="outcomes">
+      <li>Built an end-to-end geospatial medallion lakehouse on Databricks and AWS using Amazon S3, Unity Catalog, and Delta Lake. Integrated inventory, flood exposure, and vulnerability data for 2,702 Virginia dams with PySpark and Apache Sedona.</li>
+      <li>Created Lakeflow pipelines for cross-source validation and deterministic risk scoring. Identified 244 high-priority dams, narrowing the initial assessment scope by 91%.</li>
+      <li>Built an event-driven workflow with EventBridge, Step Functions, Lambda, Amazon Bedrock, and Databricks SQL to generate inspection summaries for human review.</li>
+      <li>Delivered self-service analytics through Databricks Genie and Power BI dashboards, and presented the work at the STAR-TIDES Annual Conference.</li>
+    </ul></details></li>
 <li>
   <details>
-    <summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Sep 2024 – May 2026</span></span></summary>
+    <summary><span class="org-mark" aria-hidden="true">GMU</span><span>George Mason University<span class="date">Jan 2025 – May 2026</span></span></summary>
     <p><strong>Graduate Research Assistant</strong> · Fairfax, VA</p>
     <ul class="outcomes">
       <li>Built an automated Python, LlamaIndex, and FAISS ingestion pipeline for university immigration guidance and PDF policy handbooks. Used hash-based change detection and metadata tagging to keep answers current and backed by citations.</li>
@@ -242,8 +256,25 @@ section[id] { scroll-margin-top:5rem; }
     </ul>
   </details>
 </li>
-<li><details><summary><span class="org-mark" aria-hidden="true">TCS</span><span>Tata Consultancy Services<span class="date">Oct 2022 – Aug 2024</span></span></summary><p><strong>Data Engineer · Telecom Analytics</strong> · Karnataka, India</p><ul class="outcomes"><li>Built a medallion lakehouse in Azure Databricks to combine CRM records, IoT sensor readings, and weather data.</li><li>Optimized PySpark pipelines processing 5M+ records daily, improving data freshness by 40% and reducing ETL failures by 30%.</li><li>Used anomaly detection to flag potential tower failures, reducing outage response time by 15%.</li><li>Delivered Power BI dashboards and Azure Synapse reports to help operations teams prioritize maintenance.</li></ul></details></li>
-<li><details><summary><span class="org-mark" aria-hidden="true">LTI</span><span>Larsen &amp; Toubro Infotech<span class="date">May 2019 – Sep 2022</span></span></summary><p><strong>Data Engineer · Insurance Data Platforms</strong> · Tamil Nadu, India</p><ul class="outcomes"><li>Modernized policy and claims ETL in Informatica PowerCenter, reducing processing time by 35%.</li><li>Designed dimensional models and tuned Oracle and SQL Server queries, improving report load times by 40%.</li><li>Automated source-to-target reconciliation and resolved more than 25 reporting discrepancies.</li><li>Automated nightly ingestion and scheduling with Bash and CA AutoSys and added validation and approval gates to ETL releases.</li></ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">TCS</span><span>Tata Consultancy Services<span class="date">Oct 2022 – Aug 2024</span></span></summary>
+    <p><strong>Data Engineer</strong> · Aviva Insurance</p>
+    <ul class="outcomes">
+      <li>Built PySpark ETL pipelines with Databricks and AWS Glue for policy, premium, and claims data. Used partitioning, caching, and broadcast joins to reduce processing time by 35–45%.</li>
+      <li>Designed logical and physical insurance data models and built curated Snowflake reporting layers with PySpark and SQL for actuarial analysis, financial reporting, compliance, and self-service BI.</li>
+      <li>Led regulatory reporting pipeline development and automated data validation and source-to-target reconciliation across systems of record.</li>
+      <li>Increased automated test coverage from 50% to 97% with pytest for ETL transformations and business rules.</li>
+      <li>Centralized monitoring with Amazon CloudWatch and Splunk, cutting incident detection time by 35% and resolution time by 25%. Led root cause analysis and remediation for P1/P2 incidents in 24/7 AWS production environments.</li>
+      <li>Built serverless REST APIs with AWS Lambda and Amazon API Gateway for secure data exchange between insurance applications and analytics platforms.</li>
+    </ul></details></li>
+<li><details><summary><span class="org-mark" aria-hidden="true">LTI</span><span>Larsen &amp; Toubro Infotech<span class="date">May 2019 – Sep 2022</span></span></summary>
+    <p><strong>ETL Developer</strong> · P&amp;C Insurance Analytics</p>
+    <ul class="outcomes">
+      <li>Built batch and streaming ETL pipelines with Python, SQL, and AWS (S3, EMR, EC2). Used Kafka and Spark Streaming to ingest policy, underwriting, and claims events into Amazon Redshift.</li>
+      <li>Increased policy and claims processing throughput by 20% by refactoring SQL, tuning Redshift distribution and sort keys, and streamlining Python ETL workflows.</li>
+      <li>Built a policyholder-centered dimensional model in Redshift for actuarial analysis and claims reporting.</li>
+      <li>Used Cloudera Manager to resolve Hadoop bottlenecks, reducing batch delays for actuarial and loss reporting by 30%.</li>
+      <li>Automated validation and reconciliation across production and test datasets of up to 2.5 TB, detecting schema drift and PII masking errors before reporting.</li>
+    </ul></details></li>
 <li class="undergraduate"><details><summary><span class="org-mark" aria-hidden="true">AU</span><span>Anna University<span class="date">Class of 2019</span></span></summary><p><strong>Bachelor of Technology</strong> · Chennai</p><ul class="outcomes"><li>Graduated with a 7.5/10 GPA.</li></ul></details></li>
 </ul>
 </section>
