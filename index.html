@@ -302,6 +302,19 @@ section[id] { scroll-margin-top:5rem; }
 <button type="button" data-filter="analytics" aria-pressed="false">Analytics &amp; modeling</button>
 </div>
 <div class="grid">
+<article class="card" data-category="analytics platforms">
+  <ol class="project-flow" aria-label="Project workflow"><li>FHWA pavement data</li><li>PySpark preprocessing</li><li>Cracking severity models</li></ol>
+  <div class="project-copy">
+    <ul class="stack" aria-label="Technologies"><li>PySpark</li><li>Databricks</li><li>AWS CloudFormation</li><li>EC2</li><li>Random Forest</li><li>XGBoost</li></ul>
+    <h3>SmartPave: Predictive Analysis of Pavement Friction and Road Deterioration Using Big Data</h3>
+    <p class="context">George Mason University · AIT 614 Big Data Essentials · Five-person team</p>
+    <p>Used FHWA’s Long-Term Pavement Performance data to predict cracking severity in snow-prone U.S. states and inform proactive road maintenance. The team combined more than 200,000 records on climate, traffic, pavement structure, and observed distress.</p>
+    <p>I helped clean and merge the source tables in PySpark, set up Databricks on AWS with CloudFormation, and requested an EC2 vCPU quota increase when the cluster could not launch. I also helped train and evaluate Linear Regression, Random Forest, and XGBoost models.</p>
+    <p>Linear Regression returned R² values near zero. XGBoost performed best for climate, with precipitation accounting for about 73% of its feature importance. Random Forest and XGBoost performed similarly for traffic load and repair thickness. Random Forest performed best for latitude and elevation.</p>
+    <dl class="project-metrics"><div><dt>Climate model R²</dt><dd>0.64</dd></div><div><dt>Traffic and repair model R²</dt><dd>≈0.72</dd></div><div><dt>Geography model R²</dt><dd>0.87</dd></div></dl>
+    <a class="button primary" href="https://github.com/kavyaannam/smartpave#readme">Read the case study</a>
+  </div>
+</article>
 <article class="card" data-category="analytics">
   <ol class="project-flow" aria-label="Project workflow"><li>User behavior events</li><li>KPI tracking and A/B testing</li><li>Feature recommendations</li></ol>
   <div class="project-copy">
